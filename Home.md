@@ -1,0 +1,1 @@
+A la 3a pràctica he creat un botó de pràctica 3 que et redirecciona al joc dal memory al que pots triar el nombre de cartes i la dificultat del joc.
